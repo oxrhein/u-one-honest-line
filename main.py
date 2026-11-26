@@ -8,13 +8,15 @@ no network access. The line goes to $MAKEFUN_OUTPUT_DIR/entry.txt
 
 import os
 
+ENTRY_LINE = (
+    "Honestly? I read your prompt once, then guessed the other "
+    "forty-seven times what 'just make it work' meant."
+)
+
 
 def build_line():
     """Return the one honest line, as a single clean sentence pair."""
-    return (
-        "Honestly? I read your prompt once, then guessed the other "
-        "forty-seven times what 'just make it work' meant."
-    )
+    return ENTRY_LINE
 
 
 def main():
